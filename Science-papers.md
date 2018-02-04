@@ -9,7 +9,7 @@ From December 4,2017 starting. I will upload some verg good science papers at he
 2. First cephalosomatic anastomosis in a human model 
 http://surgicalneurologyint.com/surgical/int-articles/first-cephalosomatic-anastomosis-in-a-human-model/
 
-3.PURDUE university:focus fMRI,brain decoding research and some brain desieases, very nice and great jobs. if you like and interested in this research area, please go to check this website! they did good and great job!
+3. pudure university:focus fMRI,brain decoding research and some brain desieases, very nice and great jobs. if you like      and interested in this research area, please go to check this website! they did good and great job!
 https://engineering.purdue.edu/libi/lab/AnimalMRI.html
 
 4. https://youtu.be/D5QMDLzmrCo   # amazing vedio
