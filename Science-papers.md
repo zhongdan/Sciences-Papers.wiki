@@ -15,3 +15,5 @@ https://engineering.purdue.edu/libi/lab/AnimalMRI.html
 4. https://youtu.be/D5QMDLzmrCo   # amazing vedio
 
 5. Hypothalamic Circuits for Predation and Evasion   https://www.sciencedirect.com/science/article/pii/s0896627318300084
+ou 
+6. Linux command, it's very nice video that show you some basic bash program skills, if you interested in programming part, I strongly recommand that this vedio. good luck for your programming road! https://www.youtube.com/watch?v=wBp0Rb-ZJak
