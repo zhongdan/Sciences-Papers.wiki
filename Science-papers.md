@@ -20,3 +20,6 @@ ou
 
 7. Jim Simons - more info see simons foundation https://www.simonsfoundation.org/flatiron/.
 "The mission of the Flatiron Institute is to advance scientific research through computational methods, including data analysis, modeling and simulation."  the vision of Flatiron Institute.
+
+8. How to contribute your code use git, more info about how to use git see https://www.youtube.com/watch?v=Y9XZQO1n_7c.
+good luck for your next programming! ( 2:40am 6.Feb, 2018)
