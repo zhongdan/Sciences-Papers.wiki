@@ -17,3 +17,6 @@ https://engineering.purdue.edu/libi/lab/AnimalMRI.html
 5. Hypothalamic Circuits for Predation and Evasion   https://www.sciencedirect.com/science/article/pii/s0896627318300084
 ou 
 6. Linux command, it's very nice video that show you some basic bash program skills, if you interested in programming part, I strongly recommand that this vedio. good luck for your programming road! https://www.youtube.com/watch?v=wBp0Rb-ZJak
+
+7. Jim Simons - more info see simons foundation https://www.simonsfoundation.org/flatiron/.
+"The mission of the Flatiron Institute is to advance scientific research through computational methods, including data analysis, modeling and simulation."  the vision of Flatiron Institute.
